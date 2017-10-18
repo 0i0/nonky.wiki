@@ -1,3 +1,3 @@
 ## Download
 
-* [0.0.1 — latest](http://goo.gl/g3QdWi)
+* [0.0.1 — latest](https://goo.gl/Ujfc9d)
